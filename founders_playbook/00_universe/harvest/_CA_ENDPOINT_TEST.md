@@ -1,4 +1,4 @@
-# Chronicling America endpoint test -- 2026-11-28T15:48:17Z
+# Chronicling America endpoint test -- 2026-11-29T15:48:03Z
 
 Run from the GitHub Actions egress (or any host) to decide which URL shape answers, because
 from this project's development machine every shape 403s and a 403 cannot be told apart from
@@ -8,13 +8,13 @@ a wrong path. `periodical_harvest.py` currently uses `www.loc.gov/chroniclingame
 
 | shape | verdict | status | bytes | detail |
 |---|---|---|---|---|
-| `loc-global-chronicling-america` | CHALLENGED | 403 | 5,975 | Cloudflare bot challenge |
-| `loc-global-fa-collection` | CHALLENGED | 403 | 5,942 | Cloudflare bot challenge |
+| `loc-global-chronicling-america` | ANSWERED | 429 | 973 | json parsed, top-level size=17 (schema unknown -- read it before counting) |
+| `loc-global-fa-collection` | ANSWERED | 429 | 973 | json parsed, top-level size=17 (schema unknown -- read it before counting) |
 | `ca-legacy-pages-results` | ANSWERED | 429 | 973 | json parsed, top-level size=17 (schema unknown -- read it before counting) |
 | `ca-legacy-newspapers-api` | ANSWERED | 429 | 973 | json parsed, top-level size=17 (schema unknown -- read it before counting) |
 | `cronidam-new-api` | ANSWERED | 429 | 973 | json parsed, top-level size=17 (schema unknown -- read it before counting) |
 | `www-chroniclingamerica-path` | ANSWERED | 429 | 973 | json parsed, top-level size=17 (schema unknown -- read it before counting) |
-| `www-collections-page-json` | CHALLENGED | 403 | 5,891 | Cloudflare bot challenge |
+| `www-collections-page-json` | ANSWERED | 429 | 973 | json parsed, top-level size=17 (schema unknown -- read it before counting) |
 
 **Probe query:** `"Wal-Mart" Bentonville` (1960-1969), chosen because the corpus is being mined for exactly this phrase and the collection advertises open OCR full text 1777-2016 -- so a working route should not return zero.
 
@@ -25,5 +25,5 @@ a wrong path. `periodical_harvest.py` currently uses `www.loc.gov/chroniclingame
 - `NOT-JSON` -- right host, wrong format parameter.
 - A count from a shape whose schema you have not opened is NOT a null. Read the body first (RD-121/RD-124: three fleet verdicts came from trusting a number nobody had opened).
 
-**ANSWERED shapes:** `ca-legacy-pages-results`, `ca-legacy-newspapers-api`, `cronidam-new-api`, `www-chroniclingamerica-path`
+**ANSWERED shapes:** `loc-global-chronicling-america`, `loc-global-fa-collection`, `ca-legacy-pages-results`, `ca-legacy-newspapers-api`, `cronidam-new-api`, `www-chroniclingamerica-path`, `www-collections-page-json`
 
