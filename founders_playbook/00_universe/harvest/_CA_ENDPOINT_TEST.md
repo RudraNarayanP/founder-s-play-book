@@ -1,4 +1,4 @@
-# Chronicling America endpoint test -- 2026-11-29T15:48:03Z
+# Chronicling America endpoint test -- 2026-11-30T19:34:43Z
 
 Run from the GitHub Actions egress (or any host) to decide which URL shape answers, because
 from this project's development machine every shape 403s and a 403 cannot be told apart from
