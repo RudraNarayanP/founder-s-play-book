@@ -1,4 +1,4 @@
-# Chronicling America endpoint test -- 2026-12-07T20:04:59Z
+# Chronicling America endpoint test -- 2026-12-08T18:56:12Z
 
 Run from the GitHub Actions egress (or any host) to decide which URL shape answers, because
 from this project's development machine every shape 403s and a 403 cannot be told apart from
@@ -8,8 +8,8 @@ a wrong path. `periodical_harvest.py` currently uses `www.loc.gov/chroniclingame
 
 | shape | verdict | status | bytes | detail |
 |---|---|---|---|---|
-| `loc-global-chronicling-america` | ANSWERED | 200 | 1,799,678 | json parsed, top-level size=39 (schema unknown -- read it before counting) |
-| `loc-global-fa-collection` | NOT-JSON | 503 | 84,899 | status=503, first bytes: <!DOCTYPE html>
+| `loc-global-chronicling-america` | ANSWERED | 200 | 1,800,048 | json parsed, top-level size=40 (schema unknown -- read it before counting) |
+| `loc-global-fa-collection` | NOT-JSON | 503 | 84,926 | status=503, first bytes: <!DOCTYPE html>
 
 
 <html lang="en" class="no-js" prefix="lc: http://loc.gov/#">
@@ -17,11 +17,11 @@ a wrong path. `periodical_harvest.py` currently uses `www.loc.gov/chroniclingame
 
 
 <title> |
-| `ca-legacy-pages-results` | NOT-FOUND | 404 | 85,015 | 404 -- the path does not exist (our own defect, not a block) |
+| `ca-legacy-pages-results` | NOT-FOUND | 404 | 84,986 | 404 -- the path does not exist (our own defect, not a block) |
 | `ca-legacy-newspapers-api` | CHALLENGED | 403 | 5,715 | Cloudflare bot challenge |
-| `cronidam-new-api` | NOT-FOUND | 404 | 2,283 | 404 -- the path does not exist (our own defect, not a block) |
-| `www-chroniclingamerica-path` | NOT-FOUND | 404 | 84,986 | 404 -- the path does not exist (our own defect, not a block) |
-| `www-collections-page-json` | ANSWERED | 520 | 956 | json parsed, top-level size=17 (schema unknown -- read it before counting) |
+| `cronidam-new-api` | NOT-FOUND | 404 | 2,667 | 404 -- the path does not exist (our own defect, not a block) |
+| `www-chroniclingamerica-path` | NOT-FOUND | 404 | 85,015 | 404 -- the path does not exist (our own defect, not a block) |
+| `www-collections-page-json` | JSON-UNPARSED | 503 | 0 |  |
 
 **Probe query:** `"Wal-Mart" Bentonville` (1960-1969), chosen because the corpus is being mined for exactly this phrase and the collection advertises open OCR full text 1777-2016 -- so a working route should not return zero.
 
@@ -32,5 +32,5 @@ a wrong path. `periodical_harvest.py` currently uses `www.loc.gov/chroniclingame
 - `NOT-JSON` -- right host, wrong format parameter.
 - A count from a shape whose schema you have not opened is NOT a null. Read the body first (RD-121/RD-124: three fleet verdicts came from trusting a number nobody had opened).
 
-**ANSWERED shapes:** `loc-global-chronicling-america`, `www-collections-page-json`
+**ANSWERED shapes:** `loc-global-chronicling-america`
 
