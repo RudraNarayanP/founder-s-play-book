@@ -1,0 +1,25 @@
+{
+ "url": "https://babel.hathitrust.org/cgi/ls?field1=ocr;q1=%22Apple%20Computer%22%20Cupertino;a=srchls;lmt=ft;facet=bothPublishDateRange:%221970-1979%22",
+ "evidence_file": "157039f036e4c5c2.html",
+ "http_status": 403,
+ "content_type": "text/html; charset=UTF-8",
+ "bytes": 65563,
+ "retrieved_at": "2026-12-11T23:44:53Z",
+ "ext": ".html",
+ "client": "python-urllib",
+ "request_headers": {
+  "User-Agent": "FoundersPlaybook-harvest/1.0 (research tool for THE FOUNDER'S PLAYBOOK; contact: research@example.org)",
+  "Accept": "text/html,application/xhtml+xml,application/json;q=0.8,*/*;q=0.7"
+ },
+ "tls_verify": "on",
+ "error_class": "",
+ "redirect_location": "",
+ "cf_mitigated": "",
+ "cf_ray": "a6885c1c38dc1d57-PDX",
+ "retry_after": "",
+ "note": "",
+ "source": "hathitrust",
+ "query_label": "HT 'Apple Computer' Cupertino 1970-1979",
+ "company": "apple",
+ "kind": "search"
+}

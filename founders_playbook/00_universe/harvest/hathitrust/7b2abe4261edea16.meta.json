@@ -1,0 +1,25 @@
+{
+ "url": "https://babel.hathitrust.org/cgi/ls?field1=ocr;q1=Chevron%20refinery%20California%20petroleum;a=srchls;lmt=ft",
+ "evidence_file": "7b2abe4261edea16.html",
+ "http_status": 403,
+ "content_type": "text/html; charset=UTF-8",
+ "bytes": 65563,
+ "retrieved_at": "2026-12-11T23:49:04Z",
+ "ext": ".html",
+ "client": "python-urllib",
+ "request_headers": {
+  "User-Agent": "FoundersPlaybook-harvest/1.0 (research tool for THE FOUNDER'S PLAYBOOK; contact: research@example.org)",
+  "Accept": "text/html,application/xhtml+xml,application/json;q=0.8,*/*;q=0.7"
+ },
+ "tls_verify": "on",
+ "error_class": "",
+ "redirect_location": "",
+ "cf_mitigated": "",
+ "cf_ray": "a688623fa8125913-PDX",
+ "retry_after": "",
+ "note": "",
+ "source": "hathitrust",
+ "query_label": "HT 'Chevron' refinery California (unbounded; ERA UNREFINED-WIDE)",
+ "company": "chevron",
+ "kind": "search"
+}

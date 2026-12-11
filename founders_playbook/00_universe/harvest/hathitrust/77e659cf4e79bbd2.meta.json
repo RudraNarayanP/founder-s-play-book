@@ -1,0 +1,25 @@
+{
+ "url": "https://babel.hathitrust.org/cgi/ls?field1=ocr;q1=%22Ford%20Motor%20Company%22%20Dearborn%20automobile;a=srchls;lmt=ft",
+ "evidence_file": "77e659cf4e79bbd2.html",
+ "http_status": 403,
+ "content_type": "text/html; charset=UTF-8",
+ "bytes": 65563,
+ "retrieved_at": "2026-12-11T23:49:13Z",
+ "ext": ".html",
+ "client": "python-urllib",
+ "request_headers": {
+  "User-Agent": "FoundersPlaybook-harvest/1.0 (research tool for THE FOUNDER'S PLAYBOOK; contact: research@example.org)",
+  "Accept": "text/html,application/xhtml+xml,application/json;q=0.8,*/*;q=0.7"
+ },
+ "tls_verify": "on",
+ "error_class": "",
+ "redirect_location": "",
+ "cf_mitigated": "",
+ "cf_ray": "a6886276fba9b642-PDX",
+ "retry_after": "",
+ "note": "",
+ "source": "hathitrust",
+ "query_label": "HT 'Ford Motor Company' Dearborn automobile (unbounded; ERA UNREFINED-WIDE)",
+ "company": "ford",
+ "kind": "search"
+}

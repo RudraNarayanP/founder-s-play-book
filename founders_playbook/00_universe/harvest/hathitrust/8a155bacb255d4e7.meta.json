@@ -1,0 +1,25 @@
+{
+ "url": "https://babel.hathitrust.org/cgi/ls?field1=ocr;q1=Facebook%20%22social%20network%22;a=srchls;lmt=ft;facet=bothPublishDateRange:%222000-2009%22;facet=bothPublishDateRange:%222010-2019%22",
+ "evidence_file": "8a155bacb255d4e7.html",
+ "http_status": 403,
+ "content_type": "text/html; charset=UTF-8",
+ "bytes": 65563,
+ "retrieved_at": "2026-12-11T23:47:01Z",
+ "ext": ".html",
+ "client": "python-urllib",
+ "request_headers": {
+  "User-Agent": "FoundersPlaybook-harvest/1.0 (research tool for THE FOUNDER'S PLAYBOOK; contact: research@example.org)",
+  "Accept": "text/html,application/xhtml+xml,application/json;q=0.8,*/*;q=0.7"
+ },
+ "tls_verify": "on",
+ "error_class": "",
+ "redirect_location": "",
+ "cf_mitigated": "",
+ "cf_ray": "a6885f415b3d8969-PDX",
+ "retry_after": "",
+ "note": "",
+ "source": "hathitrust",
+ "query_label": "HT 'Facebook' social network 2004-2013",
+ "company": "meta",
+ "kind": "search"
+}

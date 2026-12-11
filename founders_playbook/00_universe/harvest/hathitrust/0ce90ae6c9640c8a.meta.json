@@ -1,0 +1,25 @@
+{
+ "url": "https://babel.hathitrust.org/cgi/ls?field1=ocr;q1=%22Bell%20System%22%20telephone%20operating%20company;a=srchls;lmt=ft",
+ "evidence_file": "0ce90ae6c9640c8a.html",
+ "http_status": 403,
+ "content_type": "text/html; charset=UTF-8",
+ "bytes": 65563,
+ "retrieved_at": "2026-12-11T23:50:14Z",
+ "ext": ".html",
+ "client": "python-urllib",
+ "request_headers": {
+  "User-Agent": "FoundersPlaybook-harvest/1.0 (research tool for THE FOUNDER'S PLAYBOOK; contact: research@example.org)",
+  "Accept": "text/html,application/xhtml+xml,application/json;q=0.8,*/*;q=0.7"
+ },
+ "tls_verify": "on",
+ "error_class": "",
+ "redirect_location": "",
+ "cf_mitigated": "",
+ "cf_ray": "a68863f5f8c3d106-PDX",
+ "retry_after": "",
+ "note": "",
+ "source": "hathitrust",
+ "query_label": "HT 'Bell System' / 'Verizon' telephone operating company (unbounded; ERA UNREFINED-WIDE)",
+ "company": "verizon",
+ "kind": "search"
+}
