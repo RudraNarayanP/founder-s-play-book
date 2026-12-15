@@ -1,4 +1,4 @@
-# Chronicling America endpoint test -- 2026-12-13T22:19:52Z
+# Chronicling America endpoint test -- 2026-12-15T02:15:28Z
 
 Run from the GitHub Actions egress (or any host) to decide which URL shape answers, because
 from this project's development machine every shape 403s and a 403 cannot be told apart from
@@ -16,19 +16,12 @@ a wrong path. `periodical_harvest.py` currently uses `www.loc.gov/chroniclingame
 
 
 <title> |
-| `loc-global-fa-collection` | NOT-JSON | 503 | 89,714 | status=503, first bytes: <!DOCTYPE html>
-
-
-<html lang="en" class="no-js" prefix="lc: http://loc.gov/#">
-<head>
-
-
-<title> |
-| `ca-legacy-pages-results` | ANSWERED | 525 | 1,232 | json parsed, top-level size=16 (schema unknown -- read it before counting) |
-| `ca-legacy-newspapers-api` | CHALLENGED | 403 | 5,712 | Cloudflare bot challenge |
-| `cronidam-new-api` | NOT-FOUND | 404 | 2,563 | 404 -- the path does not exist (our own defect, not a block) |
+| `loc-global-fa-collection` | ANSWERED | 200 | 114,063 | json parsed, top-level size=12 (schema unknown -- read it before counting) |
+| `ca-legacy-pages-results` | NOT-FOUND | 404 | 89,789 | 404 -- the path does not exist (our own defect, not a block) |
+| `ca-legacy-newspapers-api` | CHALLENGED | 403 | 5,713 | Cloudflare bot challenge |
+| `cronidam-new-api` | NOT-FOUND | 404 | 2,326 | 404 -- the path does not exist (our own defect, not a block) |
 | `www-chroniclingamerica-path` | NOT-FOUND | 404 | 89,789 | 404 -- the path does not exist (our own defect, not a block) |
-| `www-collections-page-json` | ANSWERED | 525 | 1,232 | json parsed, top-level size=16 (schema unknown -- read it before counting) |
+| `www-collections-page-json` | ANSWERED | 200 | 2,343,551 | json parsed, top-level size=39 (schema unknown -- read it before counting) |
 
 **Probe query:** `"Wal-Mart" Bentonville` (1960-1969), chosen because the corpus is being mined for exactly this phrase and the collection advertises open OCR full text 1777-2016 -- so a working route should not return zero.
 
@@ -39,5 +32,5 @@ a wrong path. `periodical_harvest.py` currently uses `www.loc.gov/chroniclingame
 - `NOT-JSON` -- right host, wrong format parameter.
 - A count from a shape whose schema you have not opened is NOT a null. Read the body first (RD-121/RD-124: three fleet verdicts came from trusting a number nobody had opened).
 
-**ANSWERED shapes:** `ca-legacy-pages-results`, `www-collections-page-json`
+**ANSWERED shapes:** `loc-global-fa-collection`, `www-collections-page-json`
 
