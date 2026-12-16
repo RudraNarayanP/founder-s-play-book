@@ -1,0 +1,25 @@
+{
+ "url": "https://www.loc.gov/chroniclingamerica/search/titles/results/?format=json&terms=Bentonville",
+ "evidence_file": "91070c2595d2f240-r20261216T022704Z.json",
+ "http_status": 522,
+ "content_type": "application/json; charset=utf-8",
+ "bytes": 972,
+ "retrieved_at": "2026-12-16T02:27:23Z",
+ "ext": ".json",
+ "client": "python-urllib",
+ "request_headers": {
+  "User-Agent": "FoundersPlaybook-harvest/1.0 (research tool for THE FOUNDER'S PLAYBOOK; contact: research@example.org)",
+  "Accept": "application/json, text/plain, */*"
+ },
+ "tls_verify": "on",
+ "error_class": "",
+ "redirect_location": "",
+ "cf_mitigated": "",
+ "cf_ray": "a6aa3f312c8e871f-LAX",
+ "retry_after": "120",
+ "note": "",
+ "source": "chronicling_america",
+ "query_label": "CA-CANARY titles Bentonville (reachability probe, 1 request)",
+ "company": "walmart",
+ "kind": "titles"
+}
