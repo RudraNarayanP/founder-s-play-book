@@ -1,4 +1,4 @@
-# Chronicling America endpoint test -- 2026-12-24T14:13:51Z
+# Chronicling America endpoint test -- 2026-12-25T14:36:18Z
 
 Run from the GitHub Actions egress (or any host) to decide which URL shape answers, because
 from this project's development machine every shape 403s and a 403 cannot be told apart from
@@ -8,8 +8,15 @@ a wrong path. `periodical_harvest.py` currently uses `www.loc.gov/chroniclingame
 
 | shape | verdict | status | bytes | detail |
 |---|---|---|---|---|
-| `loc-global-chronicling-america` | ANSWERED | 200 | 1,803,452 | json parsed, top-level size=40 (schema unknown -- read it before counting) |
-| `loc-global-fa-collection` | NOT-JSON | 503 | 89,777 | status=503, first bytes: <!DOCTYPE html>
+| `loc-global-chronicling-america` | NOT-JSON | 503 | 89,643 | status=503, first bytes: <!DOCTYPE html>
+
+
+<html lang="en" class="no-js" prefix="lc: http://loc.gov/#">
+<head>
+
+
+<title> |
+| `loc-global-fa-collection` | NOT-JSON | 503 | 89,643 | status=503, first bytes: <!DOCTYPE html>
 
 
 <html lang="en" class="no-js" prefix="lc: http://loc.gov/#">
@@ -18,7 +25,7 @@ a wrong path. `periodical_harvest.py` currently uses `www.loc.gov/chroniclingame
 
 <title> |
 | `ca-legacy-pages-results` | NOT-FOUND | 404 | 89,760 | 404 -- the path does not exist (our own defect, not a block) |
-| `ca-legacy-newspapers-api` | CHALLENGED | 403 | 5,716 | Cloudflare bot challenge |
+| `ca-legacy-newspapers-api` | CHALLENGED | 403 | 5,713 | Cloudflare bot challenge |
 | `cronidam-new-api` | NOT-FOUND | 404 | 2,694 | 404 -- the path does not exist (our own defect, not a block) |
 | `www-chroniclingamerica-path` | NOT-FOUND | 404 | 89,760 | 404 -- the path does not exist (our own defect, not a block) |
 | `www-collections-page-json` | NOT-JSON | 503 | 89,643 | status=503, first bytes: <!DOCTYPE html>
@@ -39,5 +46,5 @@ a wrong path. `periodical_harvest.py` currently uses `www.loc.gov/chroniclingame
 - `NOT-JSON` -- right host, wrong format parameter.
 - A count from a shape whose schema you have not opened is NOT a null. Read the body first (RD-121/RD-124: three fleet verdicts came from trusting a number nobody had opened).
 
-**ANSWERED shapes:** `loc-global-chronicling-america`
+**ANSWERED shapes:** **none** -- every candidate failed; the route is still UNTRIED and no CA zero may be cited as a null.
 
