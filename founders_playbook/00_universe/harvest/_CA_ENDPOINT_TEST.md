@@ -1,4 +1,4 @@
-# Chronicling America endpoint test -- 2026-12-25T14:36:18Z
+# Chronicling America endpoint test -- 2026-12-26T13:37:18Z
 
 Run from the GitHub Actions egress (or any host) to decide which URL shape answers, because
 from this project's development machine every shape 403s and a 403 cannot be told apart from
@@ -8,34 +8,13 @@ a wrong path. `periodical_harvest.py` currently uses `www.loc.gov/chroniclingame
 
 | shape | verdict | status | bytes | detail |
 |---|---|---|---|---|
-| `loc-global-chronicling-america` | NOT-JSON | 503 | 89,643 | status=503, first bytes: <!DOCTYPE html>
-
-
-<html lang="en" class="no-js" prefix="lc: http://loc.gov/#">
-<head>
-
-
-<title> |
-| `loc-global-fa-collection` | NOT-JSON | 503 | 89,643 | status=503, first bytes: <!DOCTYPE html>
-
-
-<html lang="en" class="no-js" prefix="lc: http://loc.gov/#">
-<head>
-
-
-<title> |
-| `ca-legacy-pages-results` | NOT-FOUND | 404 | 89,760 | 404 -- the path does not exist (our own defect, not a block) |
-| `ca-legacy-newspapers-api` | CHALLENGED | 403 | 5,713 | Cloudflare bot challenge |
-| `cronidam-new-api` | NOT-FOUND | 404 | 2,694 | 404 -- the path does not exist (our own defect, not a block) |
-| `www-chroniclingamerica-path` | NOT-FOUND | 404 | 89,760 | 404 -- the path does not exist (our own defect, not a block) |
-| `www-collections-page-json` | NOT-JSON | 503 | 89,643 | status=503, first bytes: <!DOCTYPE html>
-
-
-<html lang="en" class="no-js" prefix="lc: http://loc.gov/#">
-<head>
-
-
-<title> |
+| `loc-global-chronicling-america` | ROUTE-FAILED | - | 42 | TimeoutError: The read operation timed out |
+| `loc-global-fa-collection` | NOT-JSON | 503 | 62 | status=503, first bytes: <html><body><b>Http/1.1 Service Unavailable</b></body> </html> |
+| `ca-legacy-pages-results` | NOT-JSON | 503 | 62 | status=503, first bytes: <html><body><b>Http/1.1 Service Unavailable</b></body> </html> |
+| `ca-legacy-newspapers-api` | NOT-JSON | 503 | 62 | status=503, first bytes: <html><body><b>Http/1.1 Service Unavailable</b></body> </html> |
+| `cronidam-new-api` | NOT-FOUND | 404 | 2,736 | 404 -- the path does not exist (our own defect, not a block) |
+| `www-chroniclingamerica-path` | NOT-JSON | 503 | 62 | status=503, first bytes: <html><body><b>Http/1.1 Service Unavailable</b></body> </html> |
+| `www-collections-page-json` | NOT-JSON | 503 | 62 | status=503, first bytes: <html><body><b>Http/1.1 Service Unavailable</b></body> </html> |
 
 **Probe query:** `"Wal-Mart" Bentonville` (1960-1969), chosen because the corpus is being mined for exactly this phrase and the collection advertises open OCR full text 1777-2016 -- so a working route should not return zero.
 
